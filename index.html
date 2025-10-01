@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="style.css" />
+    <title>ROCK PAPER SCISSORS GAME</title>
+</head>
+<body>
+    <!-- Heading -->
+    <div class="header">
+        <h1>ROCK PAPER SCISSORS</h1>
+    </div>
+    <!-- INSTRUCTIONS -->
+    <div id="instructions" class="modal show">
+  <div class="modal-content">
+    <h2>How to Play</h2>
+    <p>Click on one of the images to make your move:</p>
+    <ul class="symbol">
+      <li>
+        <img src="./images/rock.png" alt="Rock" width="40"> → Rock
+      </li>
+      <li>
+        <img src="./images/paper.png" alt="Paper" width="40"> → Paper
+      </li>
+      <li>
+        <img src="./images/scissors.png" alt="Scissors" width="40"> → Scissors
+      </li>
+    </ul>
+    <p>The computer will also pick one. Winner is decided by rules:</p>
+    <ul class="rules">
+      <li>Rock beats Scissors</li>
+      <li>Scissors beats Paper</li>
+      <li>Paper beats Rock</li>
+    </ul>
+    <button id="startBtn">Start Game</button>
+  </div>
+</div>
+
+    <!-- moves to  be selected by user -->
+    <div class="main">
+        <div class="image" id="rock">
+            <img src=".\images\rock.png">
+        </div>
+        <div class="image" id="paper">
+            <img src=".\images\paper.png">
+        </div>
+        <div class="image" id="scissors">
+            <img src=".\images\scissors.png">
+        </div>
+    </div>
+    <!-- scores of both -->
+    <div class="score-board">
+        <div class="score">
+        <p id="user">0</p>
+        <p>USER</p>
+        </div>
+        <div class="score">
+        <p id="comp">0</p>
+        <p>COMP</p>
+        </div>
+    </div>
+    <!-- message container -->
+    <div class="msg-container">
+        <p id="msg">Play Your Move</p>
+    </div>
+    <!-- restart button -->
+    <div class="btn-container">
+    <button id="restartBtn">Restart Game</button>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
